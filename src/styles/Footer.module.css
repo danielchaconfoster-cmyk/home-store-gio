@@ -1,0 +1,107 @@
+.footer {
+  background-color: hsl(var(--bg-secondary));
+  border-top: 1px solid hsl(var(--glass-border));
+  padding: 5rem 0 2rem;
+  margin-top: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.logo {
+  object-fit: contain;
+}
+
+.bio {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: hsl(var(--foreground) / 0.5);
+  max-width: 320px;
+}
+
+.linksBlock,
+.contactBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.link {
+  font-size: 0.95rem;
+  color: hsl(var(--foreground) / 0.6);
+  transition: var(--transition-smooth);
+}
+
+.link:hover {
+  color: hsl(var(--primary));
+  padding-left: 0.25rem;
+}
+
+.contactText {
+  font-size: 0.95rem;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.waLink {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: hsl(var(--accent));
+  transition: var(--transition-smooth);
+}
+
+.waLink:hover {
+  filter: brightness(1.2);
+  text-decoration: underline;
+}
+
+.bottom {
+  border-top: 1px solid hsl(var(--glass-border) / 0.5);
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.copy,
+.credits {
+  font-size: 0.85rem;
+  color: hsl(var(--foreground) / 0.4);
+}
+
+.credits {
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}

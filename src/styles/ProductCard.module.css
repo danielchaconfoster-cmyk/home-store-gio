@@ -1,0 +1,122 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-hover)));
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 100%; /* 1:1 Aspect Ratio */
+  background-color: hsl(var(--bg-secondary));
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: hsl(var(--foreground));
+}
+
+.description {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: hsl(var(--foreground) / 0.6);
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  gap: 1rem;
+}
+
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.originalPrice {
+  font-size: 0.8rem;
+  text-decoration: line-through;
+  color: hsl(var(--foreground) / 0.4);
+  margin-bottom: 0.1rem;
+}
+
+.price {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: hsl(var(--primary));
+}
+
+.buyBtn {
+  background: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-hover)));
+  color: hsl(var(--foreground));
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  box-shadow: 0 4px 12px hsl(var(--accent) / 0.2);
+  transition: var(--transition-smooth);
+  border: none;
+  cursor: pointer;
+}
+
+.buyBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px hsl(var(--accent) / 0.4);
+  filter: brightness(1.1);
+}
+
+.waIcon {
+  width: 16px;
+  height: 16px;
+}
