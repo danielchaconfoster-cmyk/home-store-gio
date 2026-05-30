@@ -36,8 +36,8 @@ export default function Footer() {
             <h4 className={styles.title}>Contacto</h4>
             <p className={styles.contactText}>📍 Santiago, Chile</p>
             <p className={styles.contactText}>✉️ contacto@giostore.cl</p>
-            <Link href="https://wa.me/56978685664" target="_blank" className={styles.waLink}>
-              🟢 WhatsApp: +56 9 7868 5664
+            <Link href="https://wa.me/56978401207" target="_blank" className={styles.waLink}>
+              🟢 WhatsApp: +56 9 7840 1207
             </Link>
           </div>
         </div>

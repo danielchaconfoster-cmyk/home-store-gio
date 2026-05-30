@@ -27,7 +27,7 @@ export default function Navbar() {
           <Link href="#inicio" className={styles.link}>Inicio</Link>
           <Link href="#productos" className={styles.link}>Catálogo</Link>
           <Link href="#sobre-nosotros" className={styles.link}>Sobre Nosotros</Link>
-          <Link href="https://wa.me/56978685664" target="_blank" className={`${styles.btn} animate-pulse-glow`}>
+          <Link href="https://wa.me/56978401207" target="_blank" className={`${styles.btn} animate-pulse-glow`}>
             <span>WhatsApp Directo</span>
           </Link>
         </div>
@@ -51,7 +51,7 @@ export default function Navbar() {
           <Link href="#productos" className={styles.mobileLink} onClick={() => setIsOpen(false)}>Catálogo</Link>
           <Link href="#sobre-nosotros" className={styles.mobileLink} onClick={() => setIsOpen(false)}>Sobre Nosotros</Link>
           <Link 
-            href="https://wa.me/56978685664" 
+            href="https://wa.me/56978401207" 
             target="_blank" 
             className={styles.mobileAction}
             onClick={() => setIsOpen(false)}

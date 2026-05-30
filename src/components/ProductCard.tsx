@@ -22,7 +22,7 @@ export default function ProductCard({
   tag
 }: ProductCardProps) {
   const encodedMessage = encodeURIComponent(whatsappText);
-  const whatsappUrl = `https://wa.me/56978685664?text=${encodedMessage}`;
+  const whatsappUrl = `https://wa.me/56978401207?text=${encodedMessage}`;
 
   return (
     <div className={`${styles.card} glass glow-card`}>

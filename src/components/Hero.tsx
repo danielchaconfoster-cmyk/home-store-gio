@@ -19,7 +19,7 @@ export default function Hero() {
               Ver Catálogo
             </Link>
             <Link 
-              href="https://wa.me/56978685664?text=Hola!%20Me%20interesa%20conocer%20los%20artículos%20de%20hogar%20y%20tecnología" 
+              href="https://wa.me/56978401207?text=Hola!%20Me%20interesa%20conocer%20los%20artículos%20de%20hogar%20y%20tecnología" 
               target="_blank" 
               className={styles.secondaryBtn}
             >
